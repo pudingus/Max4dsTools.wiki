@@ -34,7 +34,7 @@ We should now fill the hole in the sector. Select the border where the hole is a
 
 ![](https://i.imgur.com/0mh4KEL.png)
 
-Now we have to setup a proper object hierarchy.  
+**Now we have to setup a proper object hierarchy.**  
 Put "$portal" and "interior" under "sector". Like this:
 
 ![](https://i.imgur.com/x7Tnbgr.png)
@@ -46,6 +46,7 @@ This is how the room looks in 3ds Max
 ![](https://i.imgur.com/ejExHMq.png)
 
 Now just export it, and put the object in the map, and add some lights in DCED.
+
 
 And this is how it looks ingame.
 ![](https://i.imgur.com/RdlKPVO.jpg)
