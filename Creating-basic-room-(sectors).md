@@ -34,7 +34,8 @@ We should now fill the hole in the sector. Select the border where the hole is a
 
 ![](https://i.imgur.com/0mh4KEL.png)
 
-Now we have to setup a proper object hierarchy. Put "$portal" and "interior" under "sector"
+Now we have to setup a proper object hierarchy.  
+Put "$portal" and "interior" under "sector". Like this:
 
 ![](https://i.imgur.com/x7Tnbgr.png)
 
