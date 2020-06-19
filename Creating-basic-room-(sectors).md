@@ -1,18 +1,25 @@
+In this guide we'll create basic room with four walls and one doorway.
+
 Sectors have to be prefixed with "sector"  
 Portals have to be prefixed with "$portal". You can name ther objects however you like
 
 ## Creating a basic room ##
+
+**First we'll create exterior walls, to cover room, so there's no otherway to see inside it, other than through the portal.**  
+(If your level is only interiors, then theres no need for them)
 
 Create a box and convert it to Editable Poly. Name it "exterior"  
 Cut out a door. Selected the cut out polygon and detach it. Name it "$portal"
 
 ![](https://i.imgur.com/acYuaNl.png)
 
+**Now let's create interior walls**  
 Clone "exterior" and name it "interior".  
-Select all interior faces and flip them, so they're facing inwards.
+Select all faces and flip them, so they're facing inwards.
 
 
-Select "interior" and clone it again, name it "sector" this time.
+**Creating sectors**  
+Select "interior" and clone it too, name it "sector" this time.
 
 You should now have 4 objects:
 - exterior
@@ -20,8 +27,10 @@ You should now have 4 objects:
 - interior
 - sector
 
-You can optionally set object colors for sectors and portals. I use yellow for sectors, purple for portals.  
-There's a hole in our sector, we should fill it. Select the border where the hole is and Cap it.
+(You can set object colors for sectors and portals. I use yellow for sectors, purple for portals.)
+ 
+We should now fill the hole in the sector. Select the border where the hole is and Cap it.  
+(Sector has to be a convex shape, but since our room is a box, we're good.)
 
 ![](https://i.imgur.com/0mh4KEL.png)
 
