@@ -30,6 +30,8 @@ You should now have 4 objects:
 (You can set object colors for sectors and portals. I use yellow for sectors, purple for portals.)
  
 We should now fill the hole in the sector. Select the border where the hole is and Cap it.  
+
+(Sector faces have to face inwards)  
 (Sector has to be a convex shape, but since our room is a box, we're good.)
 
 ![](https://i.imgur.com/0mh4KEL.png)
