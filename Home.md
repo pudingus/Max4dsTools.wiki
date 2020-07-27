@@ -29,6 +29,3 @@ Create a polygon mesh with single polygon to create a portal and prefix it with 
 Create a mesh.
 Open 4ds Parameter Editor from the utility.
 Click "Add" to add parameters and set "Object type" to Billboard
-
-### Creating skinned meshes
-You need to import skeleton from existing model. Skeletons can't be created from scratch yet.
