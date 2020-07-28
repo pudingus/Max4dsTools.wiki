@@ -1,6 +1,9 @@
 ## Installation
 Extract the downloaded files in `C:\Program Files\Autodesk\3ds Max 2020\scripts` and restart 3ds Max.
 
+3ds Max 2009 or newer required  
+Because of a bug in 3ds Max, skin exporting doesn't work in Max 2012, 2013 and 2014
+
 ## How to use
 There should be a "Mafia 4ds Import/Export" rollout in the utility panel.   
 The utility rollout can be closed - to open it again click the MAXScript button in the utility panel a select it from the dropdown.
