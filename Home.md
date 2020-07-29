@@ -2,7 +2,7 @@
 Extract the downloaded files in `C:\Program Files\Autodesk\3ds Max 2020\scripts` and restart 3ds Max.
 
 3ds Max 2009 or newer required  
-Because of a bug in 3ds Max, skin exporting doesn't work in Max 2012, 2013 and 2014
+Because of a bug in 3ds Max, skinned meshes are broken in Max 2012, 2013 and 2014
 
 ## How to use
 There should be a "Mafia 4ds Import/Export" rollout in the utility panel.   
@@ -32,3 +32,10 @@ Create a polygon mesh with single polygon to create a portal and prefix it with 
 Create a mesh.
 Open 4ds Parameter Editor from the utility.
 Click "Add" to add parameters and set "Object type" to Billboard
+
+### Creating skinned meshes
+You need to set Bone affect limit to 2 in the Skin modifier for correct export.  
+![2020-07-29_12-52-12_3dsmax](https://user-images.githubusercontent.com/39903631/88798140-baf9db80-d1a4-11ea-97e0-359c81ec282f.png)  
+This is set automatically for imported meshes.
+
+Mafia supports two bones per vertex but only for the bones that are directly connected - one weight for child bone, one for parent bone. If your weights are on bones that are not connected, the exporter will guess: If the bones are related - bone is ancestor of another, it will assign it to the descendant and its parent. If they are not, the greater weight will be assigned.
